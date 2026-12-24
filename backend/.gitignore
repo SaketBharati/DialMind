@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+uploads/
+
+# Database backups
+backups/
+*.dump
+*.backup
+*.sql.gz
+
+# AI runtime data
+ai-logs/
+conversation-history/
+evaluation-results/
+
+# Twilio runtime data
+recordings/
+transcripts/
+call-logs/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Credentials and certificates
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+
+# ESLint cache
+.eslintcache
+
+# Process files
+*.pid
+*.pid.lock
