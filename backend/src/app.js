@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-const env = require("./config/env");
+const corsOptions = require("./config/cors");
 
 const requestLogger = require("./middleware/requestLogger");
 
@@ -8,9 +8,9 @@ const app = express();
 
 app.use(requestLogger);
 app.use(
-    cors({
-        origin: new URL(env.FRONTEND_URL).origin
-    })
+    cors(
+        corsOptions
+    )
 );
 app.use(express.json());
 
